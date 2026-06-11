@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: banksy
+Version: 0.1.0
+Summary: BANKSY: spatial clustering that unifies cell typing and tissue domain segmentation
+License: GPL-3.0
+Requires-Python: >=3.10
+Requires-Dist: anndata>=0.8.0
+Requires-Dist: numpy>=1.21
+Requires-Dist: scipy>=1.7.0
+Requires-Dist: pandas>=1.3.0
+Requires-Dist: scikit-learn>=1.0.0
+Requires-Dist: scanpy>=1.8.0
+Requires-Dist: leidenalg>=0.8.0
+Requires-Dist: matplotlib>=3.4.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: psutil; extra == "dev"
